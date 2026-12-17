@@ -13,23 +13,4 @@
 
 ## About
 
-Glytherra Studio builds animation, music, and interactive character work under VoxHash Technologies. This organization hosts public profile material and product repositories.
-
-## Public surfaces
-
-- Website: https://www.glytherra.com
-- Org: https://github.com/Glytherra
-
-## Public allowlist
-
-Only link **public** GitHub repositories from this profile. Private product source stays off the org README.
-
-Currently public org profile repo:
-
-- [`.github`](https://github.com/Glytherra/.github) — this profile
-
-Product hostnames and marketing URLs are fine; private repo names are not.
-
-## Operator
-
-VoxHash Technologies · contact@voxhash.dev
+Glytherra Studio builds animation, music, and interactive character work under VoxHash Technologies.
