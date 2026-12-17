@@ -13,4 +13,4 @@
 
 ## About
 
-Glytherra Studio builds animation, music, and interactive character work under VoxHash Technologies.
+Independent UK animation house for original IP, music-led shorts, and some other related studio projects.
